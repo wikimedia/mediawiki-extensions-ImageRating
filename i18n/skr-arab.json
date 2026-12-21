@@ -1,15 +1,35 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"apihelp-imagerating-summary": "ImageRating API ماڈیول -- صفحہ ID ݙتے ونڄݨ تے صفحے وچ کیٹیگریاں رلاوݨ دی اجازت ݙیندی ہے",
+	"apihelp-imagerating-param-categories": "صفحے وچ رلاوݨ آلیاں کیٹیگریاں دی URL-encoded، کاما نال وکھ لسٹ (متن)",
+	"apihelp-imagerating-param-pageId": "سودھݨ آلے صفحے دی اندرونی سڃاݨ",
+	"apihelp-imagerating-example-1": "اندرونی ID 123 آلے صفحے وچ \"Cute cats\"، \"Lolcats\" تے \"Internet memes\" کیٹیگریاں رلیندی ہے",
 	"imagerating-add-button": "شامل کرو",
-	"imagerating-edit-summary": "قسم شامل کرو",
+	"imagerating-add-categories-title": "کیٹیگریاں رلاؤ (کاما نال وکھ)",
+	"imagerating-category": "$1 تصویراں",
+	"imagerating-community-score": "کمیونٹی سکور: $1 ({{PLURAL:$2|ہک درجہ بندی|$2 درجہ بندیاں}})",
+	"imagerating-desc": "ورتݨ آلیاں کوں [[Special:ImageRating|تصویراں دی درجہ بندی تے درجہ ݙیوݨ]] دی اجازت ݙیندے",
+	"imagerating-edit-summary": "{{PLURAL:$1|قسم شامل کرو: $2|قسماں شامل کرو: $2}}",
+	"imagerating-empty": "اتھاں کرݨ کوں کُئی کائنی۔",
+	"imagerating-featured-heading": "نمایاں تصویر",
+	"imagerating-popular-heading": "مشہور تصویراں",
+	"imagerating-popular-heading-param": "مشہور $1 تصویراں",
+	"imagerating-new-heading-param": "نویاں $1 تصویراں",
+	"imagerating-best-heading-param": "بہترین $1 تصویراں",
 	"imagerating-new-heading": "نویں فوٹو",
+	"imagerating-best-heading": "بہترین تصویراں",
 	"imagerating-menu-title": "مینیو",
+	"imagerating-submitted-by": "جمع کرݨ آلا",
+	"imagerating-ratetitle": "تصویراں درجہ بندی تے کیٹیگری کرو",
 	"imagerating-categorytitle": "ونکیاں",
 	"imagerating-upload-images": "فوٹو اپ لوڈ کرو",
 	"imagerating-prev-link": "پچھلا",
-	"imagerating-next-link": "اڳلا"
+	"imagerating-next-link": "اڳلا",
+	"action-rateimage": "تصویراں کیٹیگری تے درجہ بندی کرو",
+	"right-rateimage": "تصویراں زمرہ بند کرو تے درجہ ݙیوو"
 }
